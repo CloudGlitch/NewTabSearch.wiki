@@ -10,3 +10,7 @@ best new tab extension. Customize you new tab in youe way. Create Shortcuts and 
 
 ## versions
  * [v1](https://github.com/CloudGlitch/NewTabSearch/releases/tag/v1)
+
+## assets
+ * fonts from roboto slab google fonts
+ * icons from flaticon uicons
