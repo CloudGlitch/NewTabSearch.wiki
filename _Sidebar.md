@@ -1,0 +1,1 @@
+Cloud NewTab Search
