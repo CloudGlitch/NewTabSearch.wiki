@@ -12,7 +12,5 @@
  This version is not released yet. This version will be coming soon.
  
  ### what will be new?
-- new modern mode [ the look of modern mode will be changed ]
-- add upto 8 shortcuts in modern mode
 - automatically changing dark & light mode
 - set default search engine [ google or bing ]
