@@ -8,9 +8,7 @@
  - Hide and Show tools
 ## v1.3 
  This is the 3rd version of CloudNewTab Search
- 
- This version is not released yet. This version will be coming soon.
- 
- ### what will be new?
+
+ ### what is new?
 - automatically changing dark & light mode
 - set default search engine [ google or bing ]
