@@ -11,6 +11,7 @@ best new tab extension. Customize you new tab in youe way. Create Shortcuts and 
 ## versions
  * [v1](https://github.com/CloudGlitch/NewTabSearch/releases/tag/v1)
  * [v1.2](https://github.com/CloudGlitch/NewTabSearch/releases/tag/v1.2)
+ * [v1.3](https://github.com/CloudGlitch/NewTabSearch/releases/tag/v1.3)
 
 ## fonts and icons
 source to fonts and icons used in Cloud NewTab Search
