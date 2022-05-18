@@ -31,11 +31,13 @@ in autopredictions. press shift key to select the autoprediction
 
 **Open Settings**
 
-Click on settings button located on top-left corner or right click to open settings
+Click on settings button located on top-left corner 
 
 **How to make shortcuts**
 
-open settings > click on edit the shortcuts
+open settings and click on edit shortcuts ---> for version 1.9
+
+right click the shortcut buttons to make shortcuts ---> for version 2 or above
 
 **how to enter urls in search bar**
 
