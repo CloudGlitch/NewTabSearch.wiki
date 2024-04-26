@@ -2,32 +2,8 @@
 
 **Ease of access**
 
-press alt + b to search in bing
-
-press alt + g to search in google
-
-press alt + w to search the web
-
-press alt + i to search for images
-
-press alt + v to search for videos
-
-press alt + s to focus on search box
-
-press alt + m to open settings
-
-press alt + n to close settings
-
-press alt + h to open help
-
-enter "/b" in the search box to go back
-
-enter "/ctrl" in the search box to open settings
-
-enter "/r" in the search box to reload
-
-press down arrow or up arrow to navigate
-in autopredictions. press shift key to select the autoprediction
+alt + s to focus on search box
+alt + w to open widgets
 
 **Open Settings**
 
@@ -37,15 +13,17 @@ Click on settings button located on top-left corner
 
 open settings and click on edit shortcuts ---> for version 1.9
 
-right click the shortcut buttons to make shortcuts ---> for version 2 or above
+right click the shortcut buttons to make shortcuts ---> for version 2 above above
+
+open settings > enter shortcut name and link > click create shortcut ---> for version 2.1 and above
 
 **how to enter urls in search bar**
 
-to enter urls in search bar start with "https://" then click enter or search button. to enter file url start with "file://C:/".
+to enter urls in search bar start with "https://" then click enter or search button. to enter file url start with "file://C:/". [feature coming soon in v2.1]
 
 **Personalization**
 
-open settings and click on personalize to see personalization options
+open settings to customize [coming soon in v2.1]
 
 **other**
 
