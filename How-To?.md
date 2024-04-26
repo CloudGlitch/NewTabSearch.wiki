@@ -19,11 +19,10 @@ open settings > enter shortcut name and link > click create shortcut ---> for ve
 
 **how to enter urls in search bar**
 
-to enter urls in search bar start with "https://" then click enter or search button. to enter file url start with "file://C:/". [feature coming soon in v2.1]
-
+to enter urls in search bar start with "https://" then click enter or search button. to enter file url start with "file://C:/". 
 **Personalization**
 
-open settings to customize [coming soon in v2.1]
+open settings to customize 
 
 **other**
 
