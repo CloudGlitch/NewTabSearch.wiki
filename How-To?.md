@@ -28,4 +28,4 @@ open settings to customize
 
 buttons are blank because you have not set up any shortcuts
 
-if icons and fonts are not loading try restarting the browser or the page you can reload the page by entering "/r" in the search box
+if icons and fonts are not loading try restarting the browser or reload the page
