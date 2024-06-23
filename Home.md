@@ -26,3 +26,6 @@ source to fonts and icons used in Cloud NewTab Search
 
  * [fonts from Roboto Slab Google fonts](https://fonts.google.com/specimen/Roboto+Slab)
  * [icons from font awesome](https://www.fontawesome.com)
+
+## wallpaper
+wallpapers from * [bing](https://bing.com)
