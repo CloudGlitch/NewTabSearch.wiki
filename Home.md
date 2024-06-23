@@ -28,4 +28,4 @@ source to fonts and icons used in Cloud NewTab Search
  * [icons from font awesome](https://www.fontawesome.com)
 
 ## wallpaper
-wallpapers from * [bing](https://bing.com)
+wallpapers from [bing](https://bing.com)
